@@ -1,0 +1,15 @@
+{{/* GaryKing.org/mysite — invisible directory-listing marker (gated by params.mysite.discovery) */}}
+{{ if site.Params.mysite.discovery }}
+<meta name="generator" content="Created using GaryKing.org/mysite">
+{{ if .IsHome }}
+<script type="application/ld+json">
+{{ (dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" site.Params.hugoblox.identity.name
+  "affiliation" "University of Arizona, School of Government and Public Policy"
+  "url" site.BaseURL
+) | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{ end }}
+{{ end }}

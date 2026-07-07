@@ -1,0 +1,103 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Daniel Arnon
+  given: Daniel
+  family: Arnon
+role: Assistant Professor, School of Government and Public Policy
+bio: |
+  Daniel Arnon is an Assistant Professor in the School of Government and Public Policy at the
+  University of Arizona and a Principal Investigator with the Political Terror Scale (PTS) data
+  project. His research examines political violence and repression: why states and non-state
+  actors resort to violence, how the public perceives and responds to it, and how it is measured.
+  He works at the intersection of conflict studies, human rights measurement, and the
+  Israeli-Palestinian conflict, drawing on experiments, observational data, geographic data, and
+  archival research.
+
+affiliations:
+  - name: University of Arizona, School of Government and Public Policy
+    url: https://sgpp.arizona.edu/
+
+links:
+  - icon: at-symbol
+    url: mailto:danielarnon@arizona.edu
+    label: Email Me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=3j-gbvQAAAAJ&hl=en
+  - icon: hero/globe-alt
+    url: https://politicalterrorscale.org/
+    label: Political Terror Scale
+
+interests:
+  - Conflict between individuals and the state
+  - Lone wolf terrorism
+  - Human rights violations and state violence
+  - Politicization of measuring human rights violations
+  - Identity politics and tolerance of repression
+  - Local political institutions and loyalty, voice, or exit
+  - The Israeli-Palestinian conflict
+
+education:
+  - degree: Ph.D. Political Science
+    institution: Emory University
+    end: 2021-01-01
+  - degree: M.A. Political Science
+    institution: Emory University
+    end: 2018-01-01
+  - degree: M.Sc. Political Science and Political Economy (with distinction)
+    institution: London School of Economics
+    end: 2015-01-01
+  - degree: B.A. Political Science and B.A. Economics (summa cum laude)
+    institution: University of North Carolina Asheville
+    end: 2014-01-01
+
+experience:
+  - role: Assistant Professor
+    org: School of Government and Public Policy, University of Arizona
+    start: 2021-01-01
+    summary: |
+      Teaching and researching political violence, human rights, and the Israeli-Palestinian
+      conflict. Principal Investigator with the Political Terror Scale (PTS) data project.
+
+awards:
+  - title: Best Paper Award, Ethnicity, Nationalism, and Migration Studies Section
+    awarder: International Studies Association
+    date: "2025-01-01"
+    summary: "\"Social Cohesion and Community Displacement in Armed Conflict\" (with Michael Rubin and Richard McAlexander)"
+  - title: Best Paper Award, Middle East and North Africa Section
+    awarder: American Political Science Association
+    date: "2024-01-01"
+    summary: "\"Social Cohesion and Community Displacement in Armed Conflict\" (with Michael Rubin and Richard McAlexander)"
+  - title: Best Paper Award, Conflict Processes Section
+    awarder: American Political Science Association
+    date: "2020-01-01"
+    summary: "\"Social Cohesion and Community Displacement in Armed Conflict: Evidence from Palestinian Villages in the 1948 War\" (with Michael Rubin and Richard McAlexander)"
+  - title: Research Grant, $17,000
+    awarder: Center for Israel Education
+    date: "2019-01-01"
+    summary: "Translation and coding of Israeli paramilitary archival material (with Michael Rubin and Richard McAlexander)"
+
+skills:
+  - name: Research Methods
+    items:
+      - label: Survey & Field Experiments
+        level: 5
+      - label: Observational & Archival Data
+        level: 5
+      - label: Geographic / Spatial Data
+        level: 4
+
+languages:
+  - name: Hebrew
+    level: 5
+    label: Native
+  - name: English
+    level: 5
+    label: Proficient
+  - name: French
+    level: 3
+    label: Intermediate
+  - name: Arabic
+    level: 2
+    label: Basic
