@@ -10,14 +10,16 @@ any code.
 2. Inside it, create `index.md`. Copy the front matter from any existing publication (e.g.
    `content/publications/the-enduring-influence-of-religion-on-senators-legislative-b/index.md`)
    and edit the `title`, `authors`, `date`, `publication_types`, and `publication` fields.
-3. Set `featured: true` if you want it to appear in the "Featured Publications" grid on the
+3. Set `publication_types` to `["article-journal"]` for a published journal article, or `["article"]`
+   for a working paper — this determines whether it shows under "Published Papers" or "Working
+   Papers".
+4. Set `featured: true` if you want it to appear in the "Featured Publications" grid on the
    homepage (keep this to 3–4 papers).
-4. Commit and push — the site rebuilds automatically.
-
-## Adding a talk
-
-Same idea, under `content/events/`. Copy an existing talk's `index.md` and edit `title`,
-`location`, and `date`.
+5. **Working papers** are listed on the homepage and Publications page as a plain title + co-author
+   list (no journal/date), written directly into the `Working Papers` markdown block in
+   `content/_index.md` and `content/publications/_index.md` — add a new bullet line in both places
+   when you add a working paper.
+6. Commit and push — the site rebuilds automatically.
 
 ## Updating your bio, education, awards, or research areas
 

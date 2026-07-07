@@ -8,12 +8,11 @@ name:
 role: Assistant Professor, School of Government and Public Policy
 bio: |
   Daniel Arnon is an Assistant Professor in the School of Government and Public Policy at the
-  University of Arizona and a Principal Investigator with the Political Terror Scale (PTS) data
-  project. His research examines political violence and repression: why states and non-state
-  actors resort to violence, how the public perceives and responds to it, and how it is measured.
-  He works at the intersection of conflict studies, human rights measurement, and the
-  Israeli-Palestinian conflict, drawing on experiments, observational data, geographic data, and
-  archival research.
+  University of Arizona and co-Executive Director of the Political Terror Scale (PTS). His research
+  examines human rights, repression, and conflict: why states and non-state actors resort to
+  violence, how the public perceives and responds to it, and how it is measured. He works at the
+  intersection of conflict studies, human rights measurement, and the Israeli-Palestinian conflict,
+  drawing on experiments, observational data, geographic data, and archival research.
 
 affiliations:
   - name: University of Arizona, School of Government and Public Policy
@@ -30,13 +29,12 @@ links:
     label: Political Terror Scale
 
 interests:
-  - Conflict between individuals and the state
-  - Lone wolf terrorism
-  - Human rights violations and state violence
-  - Politicization of measuring human rights violations
-  - Identity politics and tolerance of repression
-  - Local political institutions and loyalty, voice, or exit
+  - Human rights and repression
+  - Political violence and conflict
+  - Human rights measurement
+  - Public perceptions of violence and atrocity
   - The Israeli-Palestinian conflict
+  - Identity politics and tolerance of repression
 
 education:
   - degree: Ph.D. Political Science
@@ -57,8 +55,8 @@ experience:
     org: School of Government and Public Policy, University of Arizona
     start: 2021-01-01
     summary: |
-      Teaching and researching political violence, human rights, and the Israeli-Palestinian
-      conflict. Principal Investigator with the Political Terror Scale (PTS) data project.
+      Teaching and researching human rights, repression, and conflict, with a focus on the
+      Israeli-Palestinian conflict. Co-Executive Director of the Political Terror Scale (PTS).
 
 awards:
   - title: Best Paper Award, Ethnicity, Nationalism, and Migration Studies Section

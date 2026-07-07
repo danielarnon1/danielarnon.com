@@ -21,7 +21,7 @@ content and a few config values, not the framework itself.
 ## Content model
 
 - `content/_index.md` — homepage, built from reusable "blocks" (`resume-biography-3`, `markdown`,
-  `collection`). This is the single source for the hero bio, featured/all publications, and talks.
+  `collection`). This is the single source for the hero bio and publications.
 - `data/authors/me.yaml` — the one file holding bio, education, experience, awards, languages,
   skills, and profile links. The homepage and `content/experience.md` both read from this file via
   the author-profile blocks — don't duplicate this data elsewhere.
@@ -29,12 +29,20 @@ content and a few config values, not the framework itself.
   one of the CSL-ish vocabulary the theme recognizes: `article-journal`, `chapter`, `book`,
   `report`, `article` (used here for preprints/working papers), `paper-conference`, `thesis`,
   `patent`. See `modules/blox/i18n/en.yaml` (`pub_*` ids) for the authoritative list if extending.
-- `content/events/<slug>/index.md` — talks/presentations, surfaced on the homepage's "Invited
-  Talks" collection.
+  **Published vs. working papers**: the homepage and `content/publications/_index.md` filter a
+  `collection` block on `publication_type: article-journal` for "Published Papers" (only journal
+  articles), and hand-list "Working Papers" as a plain title + co-author markdown list (no journal,
+  no date — these are unpublished manuscripts, so a citation-style date would be misleading). Book
+  chapters, technical reports, and the book-in-progress exist as pages but are intentionally not
+  surfaced in either homepage list — only reachable via their direct URL or a future dedicated
+  section.
 - `content/projects/<slug>/index.md` — data projects and software (e.g. the Political Terror
-  Scale).
+  Scale, where Daniel Arnon is co-Executive Director).
 - `content/teaching.md`, `content/experience.md` — plain landing pages with hand-written Markdown
   or resume blocks; not auto-generated.
+- There is no talks/events section — it was removed at the owner's request. If reintroduced, the
+  `events` content type ships with the upstream kit (`content/events/<slug>/index.md`) and a
+  `collection` block with `filters.folders: [events]` can surface it again.
 
 ## Design system
 
